@@ -1,10 +1,9 @@
-
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from "./ui/dropdown-menu";
+} from "../ui/dropdown-menu";
 import { MoreHorizontal } from "lucide-react";
 
 interface Transaction {

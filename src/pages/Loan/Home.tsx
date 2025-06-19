@@ -1,8 +1,8 @@
-import MyPortfolio from "../../components/DashboardComponents/MyPortfolio";
-import PortfolioTracker from "../../components/DashboardComponents/PortfolioTracker";
-import WalletScore from "../../components/DashboardComponents/WalletScore";
-import LoanCalculation from "../../components/DashboardComponents/LoanCalculation";
-import LoanDetails from "../../components/DashboardComponents/LoanDetails";
+import MyPortfolio from "@/components/LoanComponents/MyPortfolio";
+import PortfolioTracker from "@/components/LoanComponents/PortfolioTracker";
+import WalletScore from "@/components/LoanComponents/WalletScore";
+import LoanCalculation from "@/components/LoanComponents/LoanCalculation";
+import LoanDetails from "@/components/LoanComponents/LoanDetails";
 
 function Home() {
   return (

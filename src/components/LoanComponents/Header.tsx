@@ -3,7 +3,7 @@ import {
   Search,
   Bell,
   PanelRight,
-  CircleX,
+  XCircle,
   MessageSquare,
   ChevronDown,
   User,
@@ -17,14 +17,17 @@ import {
   DropdownMenuItem,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
+} from "../ui/dropdown-menu";
 
 interface HeaderProps {
   onToggleSidebar: () => void;
   onToggleMobileSidebar: () => void;
 }
 
-const Header = ({ onToggleSidebar, onToggleMobileSidebar }: HeaderProps) => {
+const LoanHeader = ({
+  onToggleSidebar,
+  onToggleMobileSidebar,
+}: HeaderProps) => {
   const [searchText, setSearchText] = useState("");
 
   const userDetails = {
@@ -77,7 +80,7 @@ const Header = ({ onToggleSidebar, onToggleMobileSidebar }: HeaderProps) => {
             className="w-full p-2 focus:outline-none"
           />
 
-          <CircleX
+          <XCircle
             className={`h-6 w-6 cursor-pointer hover:text-gray-600 ${
               searchText ? "opacity-100" : "opacity-0"
             }`}
@@ -130,4 +133,4 @@ const Header = ({ onToggleSidebar, onToggleMobileSidebar }: HeaderProps) => {
   );
 };
 
-export default Header;
+export default LoanHeader;

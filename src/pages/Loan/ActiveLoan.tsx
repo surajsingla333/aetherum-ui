@@ -1,6 +1,6 @@
 import MetricCard, {
   type MetricData,
-} from "../../components/DashboardComponents/MetricCard";
+} from "@/components/LoanComponents/MetricCard";
 
 // Loan metrics data
 const LOAN_METRICS: MetricData[] = [

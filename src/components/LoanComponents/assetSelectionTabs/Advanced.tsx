@@ -5,8 +5,8 @@ import {
   ChartTooltip,
   ChartTooltipContent,
   type ChartConfig,
-} from "../ui/chart";
-import { Button } from "../ui/button";
+} from "../../ui/chart";
+import { Button } from "../../ui/button";
 
 interface AdvancedProps {
   selectedAsset?: {

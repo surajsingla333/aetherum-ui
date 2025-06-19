@@ -4,7 +4,7 @@ import {
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from "./ui/dropdown-menu";
+} from "../ui/dropdown-menu";
 import { ChevronDown, FileText, Link2, Plus, Upload } from "lucide-react";
 
 const actionCards: ActionCardProps[] = [

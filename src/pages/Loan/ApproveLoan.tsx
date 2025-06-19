@@ -5,10 +5,10 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "../../components/DashboardComponents/ui/table";
-import QualifiedloanValue from "../../components/DashboardComponents/QualifiedloanValue";
-import LoanDetails from "../../components/DashboardComponents/LoanDetails";
-import WalletScore from "../../components/DashboardComponents/WalletScore";
+} from "../../components/ui/table";
+import QualifiedloanValue from "@/components/LoanComponents/QualifiedloanValue";
+import LoanDetails from "@/components/LoanComponents/LoanDetails";
+import WalletScore from "@/components/LoanComponents/WalletScore";
 
 // Digital assets data for collateralization table
 const DIGITAL_ASSETS = [

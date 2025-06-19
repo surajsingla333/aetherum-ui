@@ -4,7 +4,7 @@ import {
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from "./ui/dropdown-menu";
+} from "../ui/dropdown-menu";
 import { ChevronDown, Plus, ChevronLeft, ChevronRight } from "lucide-react";
 import transactions from "@/constants/transactions";
 import DesktopTransactionTable from "./DesktopTransactionTable";

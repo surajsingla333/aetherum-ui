@@ -1,7 +1,7 @@
-import AssetsSelection from "@/components/AssetsSelection";
-import CollateralLoan from "../../components/DashboardComponents/CollateralLoan";
-import LoanDetails from "@/components/LoanDetails";
-import LoanCalculation from "@/components/LoanCalculation";
+import AssetsSelection from "@/components/LoanComponents/AssetsSelection";
+import CollateralLoan from "@/components/LoanComponents/CollateralLoan";
+import LoanDetails from "@/components/LoanComponents/LoanDetails";
+import LoanCalculation from "@/components/LoanComponents/LoanCalculation";
 
 const Collateral = () => {
   return (

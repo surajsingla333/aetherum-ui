@@ -5,7 +5,7 @@ import {
   ChartTooltip,
   ChartTooltipContent,
   type ChartConfig,
-} from "../ui/chart";
+} from "../../ui/chart";
 
 interface RatesProps {
   selectedAsset?: {

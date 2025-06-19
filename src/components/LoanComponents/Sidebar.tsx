@@ -5,7 +5,7 @@ import {
   X,
   Search,
   Bell,
-  CircleX,
+  XCircle,
   MessageSquare,
   ChevronDown,
   User,
@@ -18,10 +18,9 @@ import {
   DropdownMenuItem,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
+} from "../ui/dropdown-menu";
 import Sidebar1Content from "./Sidebar1Content";
 import Sidebar2Content from "./Sidebar2Content";
-import { userDetails } from "@/constants/sidebar";
 
 interface SidebarProps {
   isMobile?: boolean;
@@ -29,7 +28,13 @@ interface SidebarProps {
   isOpen?: boolean;
 }
 
-const Sidebar = ({
+const userDetails = {
+  profile: "/images/pfp.jpeg",
+  name: "John Doe",
+  role: "Frontend Developer",
+};
+
+const LoanSidebar = ({
   isMobile = false,
   onClose,
   isOpen = true,
@@ -42,7 +47,7 @@ const Sidebar = ({
   };
 
   // Show Sidebar2 on home page, Sidebar1 on transactions page
-  const shouldShowSidebar2 = location.pathname !== "/";
+  const shouldShowSidebar2 = location.pathname !== "/loan";
 
   const sidebarVariants = {
     hidden: {
@@ -87,7 +92,7 @@ const Sidebar = ({
             onChange={(e) => setSearchText(e.target.value)}
             className="w-full p-2 focus:outline-none"
           />
-          <CircleX
+          <XCircle
             className={`h-6 w-6 cursor-pointer hover:text-gray-600 ${
               searchText ? "opacity-100" : "opacity-0"
             }`}
@@ -198,16 +203,14 @@ const Sidebar = ({
         x: isOpen ? 0 : -300,
       }}
       transition={{
-        type: "spring" as const,
+        type: "spring",
         stiffness: 300,
         damping: 30,
       }}
     >
-      <div className="w-[300px]">
-        <SidebarContent />
-      </div>
+      <SidebarContent />
     </motion.div>
   );
 };
 
-export default Sidebar;
+export default LoanSidebar;

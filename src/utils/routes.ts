@@ -9,6 +9,14 @@ const routes = {
   cryptoIntegrationSuccess: "/crypto-integration-success",
   dashboard: "/dashboard",
   portfolio: "/portfolio",
+
+  // Loan routes
+  loan: "/loan",
+  loanTransactions: "/loan/transactions",
+  loanCollateral: "/loan/collateral",
+  loanApproveLoan: "/loan/approve-loan",
+  loanActiveLoan: "/loan/active-loan",
+  loanThankyou: "/loan/thankyou",
 };
 
 export default routes;

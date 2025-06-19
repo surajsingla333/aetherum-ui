@@ -1,6 +1,6 @@
 import { Upload, Link2 } from "lucide-react";
-import AutoImportTable from "@/components/AutoImportTable";
-import AutoImport from "@/components/AutoImport";
+import AutoImportTable from "@/components/LoanComponents/AutoImportTable";
+import AutoImport from "@/components/LoanComponents/AutoImport";
 import { useState } from "react";
 
 function Transactions() {

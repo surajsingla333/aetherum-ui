@@ -16,6 +16,15 @@ import UnprotectedRoute from "./routes/UnprotectedRoute";
 import routes from "./utils/routes";
 import Portfolio from "./pages/Portfolio";
 
+// Loan pages
+import LoanLayout from "./components/LoanComponents/Layout";
+import LoanHome from "./pages/Loan/Home";
+import LoanTransactions from "./pages/Loan/Transactions";
+import LoanCollateral from "./pages/Loan/Collateral";
+import LoanApproveLoan from "./pages/Loan/ApproveLoan";
+import LoanActiveLoan from "./pages/Loan/ActiveLoan";
+import LoanThankyou from "./pages/Loan/Thankyou";
+
 function Home() {
   const navigate = useNavigate();
 
@@ -151,6 +160,67 @@ function App() {
           </UnprotectedRoute>
         }
       />
+
+      {/* Loan Routes - Unprotected */}
+      <Route
+        path={routes.loan}
+        element={
+          <UnprotectedRoute>
+            <LoanLayout>
+              <LoanHome />
+            </LoanLayout>
+          </UnprotectedRoute>
+        }
+      />
+      <Route
+        path={routes.loanTransactions}
+        element={
+          <UnprotectedRoute>
+            <LoanLayout>
+              <LoanTransactions />
+            </LoanLayout>
+          </UnprotectedRoute>
+        }
+      />
+      <Route
+        path={routes.loanCollateral}
+        element={
+          <UnprotectedRoute>
+            <LoanLayout>
+              <LoanCollateral />
+            </LoanLayout>
+          </UnprotectedRoute>
+        }
+      />
+      <Route
+        path={routes.loanApproveLoan}
+        element={
+          <UnprotectedRoute>
+            <LoanLayout>
+              <LoanApproveLoan />
+            </LoanLayout>
+          </UnprotectedRoute>
+        }
+      />
+      <Route
+        path={routes.loanActiveLoan}
+        element={
+          <UnprotectedRoute>
+            <LoanLayout>
+              <LoanActiveLoan />
+            </LoanLayout>
+          </UnprotectedRoute>
+        }
+      />
+      <Route
+        path={routes.loanThankyou}
+        element={
+          <UnprotectedRoute>
+            <LoanThankyou />
+          </UnprotectedRoute>
+        }
+      />
+
       <Route
         path={routes.plaid}
         element={

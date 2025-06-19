@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Search, Ellipsis } from "lucide-react";
-import { Button } from "./ui/button";
+import { Button } from "../ui/button";
 import {
   Table,
   TableBody,
@@ -8,7 +8,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "./ui/table";
+} from "../ui/table";
 import { ASSETS_DATA } from "../../../../aetherum/src/constants/assetsSelection";
 import Objects from "./assetSelectionTabs/Objects";
 import Advanced from "./assetSelectionTabs/Advanced";
